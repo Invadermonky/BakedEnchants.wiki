@@ -33,8 +33,8 @@ mods.bakedenchants.BakedEnchants.addShapelessRecipe(<minecraft:golden_shovel>, [
 ### Adding Baked Enchants
 ```zenscript
 //BakedEnchants.add(IItemStack, IEnchantment...)
-mods.bakedenchants.BakedEnchants.add(<minecraft:iron_sword:*>, <enchantment:minecraft:sharpness>.makeEnchantment(5));
-mods.bakedenchants.BakedEnchants.add(<minecraft:iron_sword:*>, <enchantment:minecraft:sharpness>.makeEnchantment(5), <enchantment:minecraft:unbreaking>.makeEnchantment(2));
+mods.bakedenchants.BakedEnchants.addBakedEnchantment(<minecraft:iron_sword:*>, <enchantment:minecraft:sharpness>.makeEnchantment(5));
+mods.bakedenchants.BakedEnchants.addBakedEnchantment(<minecraft:iron_sword:*>, <enchantment:minecraft:sharpness>.makeEnchantment(5), <enchantment:minecraft:unbreaking>.makeEnchantment(2));
 ```
 
 ### Removing Baked Enchants
