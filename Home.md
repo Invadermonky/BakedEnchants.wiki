@@ -32,18 +32,18 @@ mods.bakedenchants.BakedEnchants.addShapelessRecipe(<minecraft:golden_shovel>, [
 
 ### Adding Baked Enchants
 ```zenscript
-//BakedEnchants.add(IItemStack, IEnchantment...)
+//mods.bakedenchants.BakedEnchants.add(IItemStack, IEnchantment...)
 mods.bakedenchants.BakedEnchants.addBakedEnchantment(<minecraft:iron_sword:*>, <enchantment:minecraft:sharpness>.makeEnchantment(5));
 mods.bakedenchants.BakedEnchants.addBakedEnchantment(<minecraft:iron_sword:*>, <enchantment:minecraft:sharpness>.makeEnchantment(5), <enchantment:minecraft:unbreaking>.makeEnchantment(2));
 ```
 
 ### Removing Baked Enchants
 ```zenscript
-//BakedEnchants.remove(IItemStack)
+//mods.bakedenchants.BakedEnchants.remove(IItemStack)
 mods.bakedenchants.BakedEnchants.remove(<minecraft:golden_pickaxe:*>);
 
 //Remove all default baked enchantment items
-//BakedEnchants.removeAll()
+//mods.bakedenchants.BakedEnchants.removeAll()
 mods.bakedenchants.BakedEnchants.removeAll();
 ```
 
@@ -53,11 +53,11 @@ mods.bakedenchants.BakedEnchants.removeAll();
 
 ### Adding Baked Enchants
 ```groovy
-//BakedEnchants.add(ItemStack, Enchantment, int)
+//mods.bakedenchants.BakedEnchants.add(ItemStack, Enchantment, int)
 mods.bakedenchants.BakedEnchants.add(item('minecraft:iron_sword:*'), enchantment('minecraft:sharpness'), 5)
 
 //Add multiple baked enchantments to an item
-//BakedEnchants.add(ItemStack, Map<Enchantment, Integer>)
+//mods.bakedenchants.BakedEnchants.add(ItemStack, Map<Enchantment, Integer>)
 mods.bakedenchants.BakedEnchants.add(item('minecraft:iron_sword:*'), [
         (enchantment('minecraft:looting')): 2,
         (enchantment('minecraft:sharpness')): 5
@@ -67,7 +67,7 @@ mods.bakedenchants.BakedEnchants.add(item('minecraft:iron_sword:*'), [
 ### Removing Baked Enchants
 ```groovy
 //Remove all baked enchants from an item
-//BakedEnchants.remove(ItemStack)
+//mods.bakedenchants.BakedEnchants.remove(ItemStack)
 mods.bakedenchants.BakedEnchants.remove(item('minecraft:golden_pickaxe:*'))
 
 //Remove all default baked enchantment items
