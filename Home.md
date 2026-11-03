@@ -54,11 +54,11 @@ mods.bakedenchants.BakedEnchants.removeAll();
 ### Adding Baked Enchants
 ```groovy
 //BakedEnchants.add(ItemStack, Enchantment, int)
-BakedEnchants.add(item('minecraft:iron_sword'), enchantment('minecraft:sharpness'), 5)
+mods.bakedenchants.BakedEnchants.add(item('minecraft:iron_sword:*'), enchantment('minecraft:sharpness'), 5)
 
 //Add multiple baked enchantments to an item
 //BakedEnchants.add(ItemStack, Map<Enchantment, Integer>)
-BakedEnchants.add(item('minecraft:iron_sword:*'), [
+mods.bakedenchants.BakedEnchants.add(item('minecraft:iron_sword:*'), [
         (enchantment('minecraft:looting')): 2,
         (enchantment('minecraft:sharpness')): 5
 ])
@@ -68,8 +68,8 @@ BakedEnchants.add(item('minecraft:iron_sword:*'), [
 ```groovy
 //Remove all baked enchants from an item
 //BakedEnchants.remove(ItemStack)
-BakedEnchants.remove(item('minecraft:golden_pickaxe:*'))
+mods.bakedenchants.BakedEnchants.remove(item('minecraft:golden_pickaxe:*'))
 
 //Remove all default baked enchantment items
-BakedEnchants.removeAll()
+mods.bakedenchants.BakedEnchants.removeAll()
 ```
